@@ -7,7 +7,7 @@
 
 ### Params
 * `traderAddr` Trader address
-* `pairId` Id of the trading token pair `pairID(A_B) = int32(tokenCode(A)) << 32 | int32(tokenCode(B))` 
+* `pairId` String of trading pair, e.g. "ETH_LOOM" 
 * `amount` Amount of token to buy or sell
 * `price` Order price in ethereum
 * `action` "Buy" or "Sell"
