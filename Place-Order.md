@@ -16,34 +16,37 @@
 * `sig` Signature of signing the order with the private key of the trader address, see API Introduction for details.
 
 ### Sample Request
-> {
->   "amount": "66.51501244",
->   "price": "0.00150342",
->   "action": "Buy",
->   "nonce": 1522290645732,
->   "expireTimeSec": 1522377045,
->   "sig": "0x3d42c49bebfc912d5b6698556db273e9e38b72928b052eccd967a4bb4d31cb007b363a1a30d45ee5055b64a8a7d8bac7fc1d4d2f3009d910b856467699a58b4f00",
->   "pairId": "ETH_ADX"
-> }
+```json
+ {
+   "amount": "66.51501244",
+   "price": "0.00150342",
+   "action": "Buy",
+   "nonce": 1522290645732,
+   "expireTimeSec": 1522377045,
+   "sig": "0x3d42c49bebfc912d5b6698556db273e9e38b72928b052eccd967a4bb4d31cb007b363a1a30d45ee5055b64a8a7d8bac7fc1d4d2f3009d910b856467699a58b4f00",
+   "pairId": "ETH_ADX"
+ }
+```
 
 ### Sample Response
-
-> {
->   "order": {
->     "orderId": "10000004",
->     "pairId": "ETH_ADX",
->     "action": "Buy",
->     "price": "0.01000000",
->     "amountTotal": "10.00000000",
->     "amountFilled": "0.00000000",
->     "filledAveragePrice": "0.00000000",
->     "status": "Unfilled", // "Filled" or "Unfilled" or "PartiallyFilled" or "Cancelled" or "Expired"
->     "createTimeMs": "1522554774421",
->     "updateTimeMs": "1522554774421",
->     "expireTimeSec": "1522641169",
->     "nonce": "1522554769144"
->   }
-> }
+```json
+ {
+   "order": {
+     "orderId": "10000004",
+     "pairId": "ETH_ADX",
+     "action": "Buy",
+     "price": "0.01000000",
+     "amountTotal": "10.00000000",
+     "amountFilled": "0.00000000",
+     "filledAveragePrice": "0.00000000",
+     "status": "Unfilled", // "Filled" or "Unfilled" or "PartiallyFilled" or "Cancelled" or "Expired"
+     "createTimeMs": "1522554774421",
+     "updateTimeMs": "1522554774421",
+     "expireTimeSec": "1522641169",
+     "nonce": "1522554769144"
+   }
+ }
+```
 
 ### Note
 
