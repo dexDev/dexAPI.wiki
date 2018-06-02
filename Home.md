@@ -1,7 +1,7 @@
 # DEx.top Trading API 
 
 ## HTTP API
-* How to start
+* [How to start](https://github.com/dexDev/dexAPI/wiki/How-to-start)
 
 ### Market API
 * Get market info
