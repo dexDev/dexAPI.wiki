@@ -27,7 +27,7 @@
 | PriceE8                  | 8      | Price \* 1e8                                                                |
 | IoC(Immediate or Cancel) | 1      | Only 0 is supported for now                                                 |
 | Action                   | 1      | Buy=0, Sell=1                                                               |
-| PairId                   | 4      | int16(tokenCode(A)) << 16 \| int16(tokenCode(B))                            |
+| PairId                   | 4      | int32(tokenCode(A)) << 16 \| int32(tokenCode(B))                            |
 
 
 ### Sample Request
