@@ -7,13 +7,28 @@
 
 ### Params
 * `traderAddr` Trader address
-* `pairId` Id of the trading token pair
+* `pairId` Id of the trading token pair `pairID(A_B) = int32(tokenCode(A)) << 32 | int32(tokenCode(B))` 
 * `amount` Amount of token to buy or sell
-* `price` Order price
+* `price` Order price in ethereum
 * `action` "Buy" or "Sell"
-* `nonce` Order nonce. Recommended value is the current timestamp in millisecond
+* `nonce` Order nonce. The recommended value is the current timestamp in millisecond
 * `expireTimeSec` Order expire time (timestamp in second)
-* `sig` Signature of signing the order with the private key of the trader address, see API Introduction for details.
+* `sig` signature of Keccak256 of [signing message](#signing) using private key of the trader address. 
+
+### Signing Message
+
+| Field                    | Length | Note                                                                        |
+| ------------------------ | ------ | --------------------------------------------------------------------------- |
+| Prefix                   | 40     | Always **"\x19Ethereum Signed Message:\n70DEx2 Order: "**                   |
+| Market Address           | 20     | DEx address:  **0x7600977eb9effa627d6bd0da2e5be35e11566341**                |
+| Nonce                    | 8      |                                                                             |
+| ExpireTimeSec            | 8      |                                                                             |
+| AmountE8                 | 8      | Amount \* 1e8                                                               |
+| PriceE8                  | 8      | Price \* 1e8                                                                |
+| IoC(Immediate or Cancel) | 1      | Only 0 is supported for now                                                 |
+| Action                   | 1      | Buy=0, Sell=1                                                               |
+| PairId                   | 4      | int16(tokenCode(A)) << 16 | int16(tokenCode(B))                             |
+
 
 ### Sample Request
 ```js
