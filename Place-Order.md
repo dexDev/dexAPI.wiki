@@ -3,7 +3,7 @@
 **Request** `POST /v1/placeorder`
 
 ### HTTP Request Header
-* `Authorization: Bearer <token> Token obtained when signing in`
+* `Authorization: Bearer <token>` Token obtained when signing in
 
 ### Params
 * `traderAddr` Trader address
