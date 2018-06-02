@@ -19,7 +19,7 @@
 
 | Field                    | Length | Note                                                                        |
 | ------------------------ | ------ | --------------------------------------------------------------------------- |
-| Prefix                   | 40     | Always **"\x19Ethereum Signed Message:\n70DEx2 Order: "**                   |
+| Prefix                   | 40     | **"\x19Ethereum Signed Message:\n70DEx2 Order: "**                   |
 | Market Address           | 20     | DEx address:  **0x7600977eb9effa627d6bd0da2e5be35e11566341**                |
 | Nonce                    | 8      |                                                                             |
 | ExpireTimeSec            | 8      |                                                                             |
@@ -27,7 +27,7 @@
 | PriceE8                  | 8      | Price \* 1e8                                                                |
 | IoC(Immediate or Cancel) | 1      | Only 0 is supported for now                                                 |
 | Action                   | 1      | Buy=0, Sell=1                                                               |
-| PairId                   | 4      | int16(tokenCode(A)) << 16 | int16(tokenCode(B))                             |
+| PairId                   | 4      | int16(tokenCode(A)) << 16 \| int16(tokenCode(B))                            |
 
 
 ### Sample Request
