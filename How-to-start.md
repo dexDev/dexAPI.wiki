@@ -13,5 +13,5 @@
 1. All POST requests using JSON in the request body
 2. Trading and Account API needs `Authorization: Bearer <auth_token>` in the request header. Token needs to be obtained using Login API.
 3. The rate limit is 100/s. The maximum number of open orders per trading address is 100.
-
+4. Endpoint: https://dex.top/v1/ Endpoint for testnet: https://testnet271828.dex.top/v1
 
