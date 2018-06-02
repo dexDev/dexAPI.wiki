@@ -21,6 +21,6 @@
 
 
 ### Trading API
-* Place order
+* [Place Order](https://github.com/dexDev/dexAPI/wiki/Place-Order)
 * Cancel order
 * Cancel all orders
