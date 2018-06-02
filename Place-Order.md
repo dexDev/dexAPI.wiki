@@ -13,7 +13,7 @@
 * `action` "Buy" or "Sell"
 * `nonce` Order nonce. The recommended value is the current timestamp in millisecond
 * `expireTimeSec` Order expire time (timestamp in second)
-* `sig` signature of Keccak256 of [signing message](#signing) using private key of the trader address. 
+* `sig` signature of Keccak256 of [signing message](#signing-message) using private key of the trader address. 
 
 ### Signing Message
 
