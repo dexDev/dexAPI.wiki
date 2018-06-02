@@ -63,12 +63,3 @@
  }
 ```
 
-### Note
-
-Signing Scheme 1 (Friendly to API usage) The bytes to be hashed (using keccak256) for signing are the concatenation of the following (uints are in big-endian order):
-
-Prefix "\x19Ethereum Signed Message:\n70".
-String "DEx2 Order: " (Note the trailing whitespace)
-The market address. This is for replay attack protection when we deploy a new market.
-nonce(64)
-expireTimeSec(64) amountE8(64) priceE8(64) 0x00(8) action(8) pairId(32)
