@@ -16,7 +16,7 @@
 * `sig` Signature of signing the order with the private key of the trader address, see API Introduction for details.
 
 ### Sample Request
-```json
+```js
  {
    "amount": "66.51501244",
    "price": "0.00150342",
@@ -29,7 +29,7 @@
 ```
 
 ### Sample Response
-```json
+```js
  {
    "order": {
      "orderId": "10000004",
